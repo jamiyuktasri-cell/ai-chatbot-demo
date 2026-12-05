@@ -1,0 +1,12 @@
+Business name: Sunrise Bakery
+Location: 12 Park Street, Kolkata
+Opening hours: Monday to Saturday 8 AM to 9 PM. Closed on Sunday.
+Phone: +91 90000 00000
+Email: hello@sunrisebakery.example
+Delivery: Free delivery within 5 km for orders above Rs 500. Otherwise Rs 50.
+Custom cakes: Order at least 2 days in advance. Prices start at Rs 800 per kg.
+Eggless options: Yes, all cakes can be made eggless at no extra cost.
+Payment methods: Cash, UPI, and credit or debit cards.
+Cancellation: Orders can be cancelled up to 24 hours before delivery for a full refund.
+Allergies: Our products may contain nuts, milk, and gluten.
+Bulk orders: For orders above 20 pieces, call us 3 days in advance for a discount.
